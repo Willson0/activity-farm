@@ -28,3 +28,4 @@
 - 2026-10-08: activity 1
 - 2026-10-09: activity 1
 - 2026-10-10: activity 1
+- 2026-12-07: additional activity 2
